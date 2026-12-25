@@ -1,2 +1,0 @@
-# Locatorbro
-Custom Destination Compass
