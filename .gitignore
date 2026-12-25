@@ -1,0 +1,22 @@
+# KiCad personal settings
+*.kicad_prl
+
+# KiCad backups and history
+.history/
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Temporary files
+*.lck
+*.tmp
+*~
+~*
+_autosave-*
+fp-info-cache
+
+# macOS
+.DS_Store
+
