@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "LocatorBro")(type "KiCad")(uri "${KIPRJMOD}/LocatorBro.pretty")(options "")(descr "LocatorBro local footprints"))
+)

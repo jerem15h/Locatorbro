@@ -1,0 +1,3 @@
+(sym_lib_table
+ (lib (name "LocatorBro")(type "KiCad")(uri "${KIPRJMOD}/LocatorBro.kicad_sym")(options "")(descr "LocatorBro local symbols"))
+)
